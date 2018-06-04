@@ -29,7 +29,7 @@ $ make install_ubuntu_dep
 $ make default
 ```
 
-5. After compiling and linking, a executable file named 'dawnlightsearch' will be generated. You may install it by running:
+5. After compiling and linking, a executable file named *dawnlightsearch* will be generated. You may install it by running:
 ```sh
 $ sudo make install
 ```
