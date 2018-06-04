@@ -23,3 +23,13 @@ or
 ```sh
 $ make install_ubuntu_dep 
 ```
+
+4. Compile
+```sh
+$ make default
+```
+
+5. After compiling and linking, a executable file named 'dawnlightsearch' will be generated. You may install it by running:
+```sh
+$ sudo make install
+```
