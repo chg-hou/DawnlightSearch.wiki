@@ -26,6 +26,7 @@ $ make install_ubuntu_dep
 
 4. Compile
 ```sh
+$ export QT_SELECT=qt5
 $ make default
 ```
 
