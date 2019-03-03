@@ -15,7 +15,12 @@ $ git clone https://github.com/chg-hou/DawnlightSearch.git
 $ cd DawnlightSearch-c-version
 ```
 
-3. Install Qt build tools (qt5-qmake) and a dependent library (kio-dev or libkf5kio-dev). In Ubuntu, you could run:
+3. Make sure **lsblk**, which is part of the util-linux, is installed by running:
+```
+$ lsblk --version
+```
+
+4. Install Qt build tools (qt5-qmake) and a dependent library (kio-dev or libkf5kio-dev). In Ubuntu, you could run:
 ```sh
 $ sudo apt install qt5-qmake kio-dev libsqlite3-dev
 ```
@@ -24,13 +29,13 @@ or
 $ make install_ubuntu_dep 
 ```
 
-4. Compile
+5. Compile
 ```sh
 $ export QT_SELECT=qt5
 $ make default
 ```
 
-5. After compiling and linking, a executable file named *dawnlightsearch* will be generated. You may install it by running:
+6. After compiling and linking, a executable file named *dawnlightsearch* will be generated. You may install it by running:
 ```sh
 $ sudo make install
 ```
