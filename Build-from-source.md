@@ -15,7 +15,7 @@ $ git clone https://github.com/chg-hou/DawnlightSearch.git
 $ cd DawnlightSearch-c-version
 ```
 
-3. Make sure **lsblk**, which is part of the util-linux, is installed by running:
+3. Check **lsblk**, which is part of the util-linux, is installed by running:
 ```
 $ lsblk --version
 ```
