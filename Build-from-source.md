@@ -22,7 +22,7 @@ $ lsblk --version
 
 4. Install Qt build tools (qt5-qmake) and a dependent library (kio-dev or libkf5kio-dev). In Ubuntu, you could run:
 ```sh
-$ sudo apt install qt5-qmake kio-dev libsqlite3-dev
+$ sudo apt install qt5-qmake kio-dev libsqlite3-dev util-linux
 ```
 or
 ```sh
